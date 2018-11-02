@@ -4,8 +4,8 @@
 
 ### Core Classes
 
-- [`Property`](PSD_IFC5#property)
 - [`PropertySet`](PSD_IFC5#propertyset)
+- [`Property`](PSD_IFC5#property)
 - [`Localization`](PSD_IFC5#localization)
 
 ### Property Type Classes
