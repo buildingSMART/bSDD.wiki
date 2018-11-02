@@ -1,12 +1,5 @@
 ## `ApplicableIfcClass`
 
-```csharp
-public class PSD_IFC5.ApplicableIfcClass
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `String` | name |  | 
@@ -15,28 +8,15 @@ Properties
 
 ## `EnumerationValue`
 
-```csharp
-public class PSD_IFC5.EnumerationValue
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `String` | definition |  | 
 | `String` | ifdGuid |  | 
-| `List<Localization>` | localizations |  | 
+| `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
 | `String` | name |  | 
 
 
 ## `IfcDataType`
-
-```csharp
-public enum PSD_IFC5.IfcDataType
-    : Enum, IComparable, IFormattable, IConvertible
-
-```
 
 Enum
 
@@ -152,13 +132,6 @@ Enum
 
 ## `IfcVersion`
 
-```csharp
-public class PSD_IFC5.IfcVersion
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `String` | schema |  | 
@@ -166,13 +139,6 @@ Properties
 
 
 ## `Localization`
-
-```csharp
-public class PSD_IFC5.Localization
-
-```
-
-Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -185,13 +151,6 @@ Properties
 
 ## `Property`
 
-```csharp
-public class PSD_IFC5.Property
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `String` | definition |  | 
@@ -199,7 +158,7 @@ Properties
 | `String` | ifdGuid |  | 
 | `String` | legacyGuid |  | 
 | `String` | legacyGuidAsIfcGlobalId |  | 
-| `List<Localization>` | localizations |  | 
+| `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
 | `String` | name |  | 
 | `PublicationStatus` | status |  | 
 | `TypeComplexProperty` | typeComplexProperty |  | 
@@ -213,13 +172,6 @@ Properties
 
 ## `PropertySet`
 
-```csharp
-public class PSD_IFC5.PropertySet
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `List<ApplicableIfcClass>` | applicableIfcClasses |  | 
@@ -227,19 +179,12 @@ Properties
 | `IfcVersion` | ifcVersion |  | 
 | `String` | ifdGuid |  | 
 | `String` | legacyGuid |  | 
-| `List<Localization>` | localizations |  | 
+| `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
 | `String` | name |  | 
-| `List<Property>` | properties |  | 
+| `List<`[`Property`](PSD_IFC5#property)`>` | Properties|  | 
 
 
 ## `PublicationStatus`
-
-```csharp
-public class PSD_IFC5.PublicationStatus
-
-```
-
-Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -257,12 +202,6 @@ Properties
 
 ## `ReferenceClass`
 
-```csharp
-public enum PSD_IFC5.ReferenceClass
-    : Enum, IComparable, IFormattable, IConvertible
-
-```
-
 Enum
 
 | Value | Name | Summary | 
@@ -279,13 +218,6 @@ Enum
 
 ## `TableDefValues`
 
-```csharp
-public class PSD_IFC5.TableDefValues
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `IfcDataType` | dataType |  | 
@@ -295,14 +227,6 @@ Properties
 
 ## `TypeComplexProperty`
 
-```csharp
-public class PSD_IFC5.TypeComplexProperty
-    : TypeOfValue
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `String` | name |  | 
@@ -311,27 +235,12 @@ Properties
 
 ## `TypeOfValue`
 
-```csharp
-public class PSD_IFC5.TypeOfValue
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `String` | typeName |  | 
 
 
 ## `TypePropertyBoundedValue`
-
-```csharp
-public class PSD_IFC5.TypePropertyBoundedValue
-    : TypeOfValue
-
-```
-
-Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -344,14 +253,6 @@ Properties
 
 ## `TypePropertyEnumeratedValue`
 
-```csharp
-public class PSD_IFC5.TypePropertyEnumeratedValue
-    : TypeOfValue
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `List<EnumerationValue>` | enumerationValues |  | 
@@ -359,14 +260,6 @@ Properties
 
 
 ## `TypePropertyListValue`
-
-```csharp
-public class PSD_IFC5.TypePropertyListValue
-    : TypeOfValue
-
-```
-
-Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -377,14 +270,6 @@ Properties
 
 
 ## `TypePropertyReferenceValue`
-
-```csharp
-public class PSD_IFC5.TypePropertyReferenceValue
-    : TypeOfValue
-
-```
-
-Properties
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
@@ -397,14 +282,6 @@ Properties
 
 ## `TypePropertySingleValue`
 
-```csharp
-public class PSD_IFC5.TypePropertySingleValue
-    : TypeOfValue
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `IfcDataType` | dataType |  | 
@@ -414,18 +291,8 @@ Properties
 
 ## `TypePropertyTableValue`
 
-```csharp
-public class PSD_IFC5.TypePropertyTableValue
-    : TypeOfValue
-
-```
-
-Properties
-
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `TableDefValues` | DefinedValue |  | 
 | `TableDefValues` | DefiningValue |  | 
 | `String` | Expression |  | 
-
-
