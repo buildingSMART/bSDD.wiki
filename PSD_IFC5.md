@@ -15,10 +15,6 @@
 | `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
 | `String` | name |  | 
 
-
-
-
-
 ## `IfcVersion`
 
 | Type | Name | Summary | 
@@ -44,10 +40,7 @@
 | --- | --- | --- | 
 | `String` | name |  | 
 | `String` | definition |  | 
-| `String` | dictionaryIdentifier |  | 
-| `String` | ifdGuid |  | 
-| `String` | legacyGuid |  | 
-| `String` | legacyGuidAsIfcGlobalId |  | 
+| [`DictionaryReference`](PSD_IFC5#DictionaryReference) | dictionaryReference|  | 
 | `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
 | [`PublicationStatus`](PSD_IFC5#publicationStatus) | status |  | 
 | [`TypeComplexProperty`](PSD_IFC5#typeComplexProperty) | typeComplexProperty |  | 
@@ -65,7 +58,7 @@
 | --- | --- | --- | 
 | `String` | name |  | 
 | `String` | definition |  | 
-| `String` | ifdGuid |  |
+| [`DictionaryReference`](PSD_IFC5#DictionaryReference) | dictionaryReference|  | 
 | `List<`[`ApplicableIfcClass`](PSD_IFC5#applicableIfcClass)`>` | applicableIfcClasses |  | 
 | [`IfcVersion`](PSD_IFC5#ifcVersion) | ifcVersion |  | 
 | `String` | legacyGuid |  | 
@@ -169,6 +162,19 @@
 | [`TableDefValues`](PSD_IFC5#TableDefValues) | DefinedValue |  | 
 | [`TableDefValues`](PSD_IFC5#TableDefValues) | DefiningValue |  | 
 | `String` | Expression |  | 
+
+
+## `DictionaryReference`
+
+| Type | Name | Summary | 
+| ------- | --- | --- | 
+|`string` |dictionaryIdentifier |  | 
+|`string` |dictionaryNamespace |  | 
+|`string` |dictionaryWebUri |  | 
+|`string` |dictionaryApiUri |  | 
+|`string` |ifdGuid |  | 
+|`string` |legacyGuid |  | 
+|`string` |legacyGuidAsIfcGlobalId |  | 
 
 ## `ReferenceClass`
 
