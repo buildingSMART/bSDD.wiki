@@ -10,7 +10,6 @@ Draft-Version
 ### Property Type Classes
 
 - [`TypeComplexProperty`](PSD_IFC5#typecomplexproperty)
-- [`TypeOfValue`](PSD_IFC5#typeofvalue)
 - [`TypePropertyBoundedValue`](PSD_IFC5#typepropertyboundedvalue)
 - [`TypePropertyEnumeratedValue`](PSD_IFC5#typepropertyenumeratedvalue)
 - [`TypePropertyListValue`](PSD_IFC5#typepropertylistvalue)
@@ -26,3 +25,4 @@ Draft-Version
 - [`PublicationStatus`](PSD_IFC5#publicationstatus)
 - [`ReferenceClass`](PSD_IFC5#referenceclass)
 - [`TableDefValues`](PSD_IFC5#tabledefvalues)
+- [`TypeOfValue`](PSD_IFC5#typeofvalue)
