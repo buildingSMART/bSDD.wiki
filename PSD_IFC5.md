@@ -89,22 +89,6 @@
 | `Int32` | versionNumber |  | 
 
 
-## `ReferenceClass`
-
-Enum
-
-| Value | Name | Summary | 
-| --- | --- | --- | 
-| `0` | IfcMaterialDefinition |  | 
-| `1` | IfcPerson |  | 
-| `2` | IfcOrganization |  | 
-| `3` | IfcPersonAndOrganization |  | 
-| `4` | IfcExternalReference |  | 
-| `5` | IfcTimeSeries |  | 
-| `6` | IfcAddress |  | 
-| `7` | IfcAppliedValue |  | 
-
-
 ## `TableDefValues`
 
 | Type | Name | Summary | 
@@ -144,7 +128,7 @@ Enum
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `List<EnumerationValue>` | enumerationValues |  | 
+| `List<`[`EnumerationValue`](PSD_IFC5#EnumerationValue)`>` | enumerationValues |  | 
 | `String` | listName |  | 
 
 
@@ -164,7 +148,7 @@ Enum
 | --- | --- | --- | 
 | `String` | guid |  | 
 | `String` | libraryName |  | 
-| `ReferenceClass` | refType |  | 
+| [`ReferenceClass`](PSD_IFC5#ReferenceClass) | refType |  | 
 | `String` | sectionref |  | 
 | `String` | url |  | 
 
@@ -182,9 +166,24 @@ Enum
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `TableDefValues` | DefinedValue |  | 
-| `TableDefValues` | DefiningValue |  | 
+| [`TableDefValues`](PSD_IFC5#TableDefValues) | DefinedValue |  | 
+| [`TableDefValues`](PSD_IFC5#TableDefValues) | DefiningValue |  | 
 | `String` | Expression |  | 
+
+## `ReferenceClass`
+
+Enum
+
+| Value | Name | Summary | 
+| --- | --- | --- | 
+| `0` | IfcMaterialDefinition |  | 
+| `1` | IfcPerson |  | 
+| `2` | IfcOrganization |  | 
+| `3` | IfcPersonAndOrganization |  | 
+| `4` | IfcExternalReference |  | 
+| `5` | IfcTimeSeries |  | 
+| `6` | IfcAddress |  | 
+| `7` | IfcAppliedValue |  | 
 
 ## `IfcDataType`
 
