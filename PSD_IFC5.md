@@ -197,7 +197,7 @@ Enum
 
 | Value | Name | Summary | 
 | --- | --- | --- | 
-| `0` | IfcAmountOfSubstanceMeasure |  | 
+| `0` | IfcAmountOfSubstanceMeasure | [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcamountofsubstancemeasure.htm) | 
 | `1` | IfcContextDependentMeasure |  | 
 | `2` | IfcCountMeasure |  | 
 | `3` | IfcDescriptiveMeasure |  | 
