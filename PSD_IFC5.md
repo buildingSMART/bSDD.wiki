@@ -16,6 +16,176 @@
 | `String` | name |  | 
 
 
+
+
+
+## `IfcVersion`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | schema |  | 
+| `String` | version |  | 
+
+
+## `Localization`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | language |  | 
+| `String` | name |  | 
+| `String` | definition |  | 
+| `String` | description |  | 
+| `String` | example |  | 
+
+
+## `Property`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | name |  | 
+| `String` | definition |  | 
+| `String` | dictionaryIdentifier |  | 
+| `String` | ifdGuid |  | 
+| `String` | legacyGuid |  | 
+| `String` | legacyGuidAsIfcGlobalId |  | 
+| `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
+| [`PublicationStatus`](PSD_IFC5#publicationStatus) | status |  | 
+| [`TypeComplexProperty`](PSD_IFC5#typeComplexProperty) | typeComplexProperty |  | 
+| [`TypePropertyBoundedValue`](PSD_IFC5#typePropertyBoundedValue) | typePropertyBoundedValue |  | 
+| [`TypePropertyEnumeratedValue`](PSD_IFC5#typePropertyEnumeratedValue) | typePropertyEnumeratedValue |  | 
+| [`TypePropertyListValue`](PSD_IFC5#typePropertyListValue) | typePropertyListValue |  | 
+| [`TypePropertyReferenceValue`](PSD_IFC5#typePropertyReferenceValue) | typePropertyReferenceValue |  | 
+| [`TypePropertySingleValue`](PSD_IFC5#typePropertySingleValue) | typePropertySingleValue |  | 
+| [`TypePropertyTableValue`](PSD_IFC5#typePropertyTableValue) | typePropertyTableValue |  | 
+
+
+## `PropertySet`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | name |  | 
+| `String` | definition |  | 
+| `String` | ifdGuid |  |
+| `List<`[`ApplicableIfcClass`](PSD_IFC5#applicableIfcClass)`>` | applicableIfcClasses |  | 
+| [`IfcVersion`](PSD_IFC5#ifcVersion) | ifcVersion |  | 
+| `String` | legacyGuid |  | 
+| `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
+| `List<`[`Property`](PSD_IFC5#property)`>` | properties|  | 
+
+
+## `PublicationStatus`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `DateTime` | dateOfActivation |  | 
+| `DateTime` | dateOfCreation |  | 
+| `DateTime` | dateOfDeactivation |  | 
+| `DateTime` | dateOfLastChange |  | 
+| `DateTime` | dateOfRevision |  | 
+| `DateTime` | dateOfVersion |  | 
+| `String` | languageOfCreator |  | 
+| `Int32` | revisionNumber |  | 
+| `String` | status |  | 
+| `Int32` | versionNumber |  | 
+
+
+## `ReferenceClass`
+
+Enum
+
+| Value | Name | Summary | 
+| --- | --- | --- | 
+| `0` | IfcMaterialDefinition |  | 
+| `1` | IfcPerson |  | 
+| `2` | IfcOrganization |  | 
+| `3` | IfcPersonAndOrganization |  | 
+| `4` | IfcExternalReference |  | 
+| `5` | IfcTimeSeries |  | 
+| `6` | IfcAddress |  | 
+| `7` | IfcAppliedValue |  | 
+
+
+## `TableDefValues`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| [`IfcDataType`](PSD_IFC5#IfcDataType) | dataType |  | 
+| `String` | measureType |  | 
+| `String` | unitType |  | 
+
+
+## `TypeComplexProperty`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | name |  | 
+| `List<`[`Property`](PSD_IFC5#property)`>` | subProperties |  | 
+
+
+## `TypeOfValue`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | typeName |  | 
+
+
+## `TypePropertyBoundedValue`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| [`IfcDataType`](PSD_IFC5#IfcDataType) | dataType |  | 
+| `String` | LowerBoundValue |  | 
+| `String` | measureType |  | 
+| `String` | unitType |  | 
+| `String` | UpperBoundValue |  | 
+
+
+## `TypePropertyEnumeratedValue`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `List<EnumerationValue>` | enumerationValues |  | 
+| `String` | listName |  | 
+
+
+## `TypePropertyListValue`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| [`IfcDataType`](PSD_IFC5#IfcDataType) | dataType |  | 
+| `List<String>` | listValues |  | 
+| `String` | measureType |  | 
+| `String` | unitType |  | 
+
+
+## `TypePropertyReferenceValue`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `String` | guid |  | 
+| `String` | libraryName |  | 
+| `ReferenceClass` | refType |  | 
+| `String` | sectionref |  | 
+| `String` | url |  | 
+
+
+## `TypePropertySingleValue`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| [`IfcDataType`](PSD_IFC5#IfcDataType) | dataType |  | 
+| `String` | measureType |  | 
+| `String` | unitType |  | 
+
+
+## `TypePropertyTableValue`
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `TableDefValues` | DefinedValue |  | 
+| `TableDefValues` | DefiningValue |  | 
+| `String` | Expression |  | 
+
 ## `IfcDataType`
 
 Enum
@@ -128,171 +298,3 @@ Enum
 | `103` | IfcVolumetricFlowRateMeasure |  | 
 | `104` | IfcWarpingConstantMeasure |  | 
 | `105` | IfcWarpingMomentMeasure |  | 
-
-
-## `IfcVersion`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | schema |  | 
-| `String` | version |  | 
-
-
-## `Localization`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | definition |  | 
-| `String` | description |  | 
-| `String` | example |  | 
-| `String` | language |  | 
-| `String` | name |  | 
-
-
-## `Property`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | name |  | 
-| `String` | definition |  | 
-| `String` | dictionaryIdentifier |  | 
-| `String` | ifdGuid |  | 
-| `String` | legacyGuid |  | 
-| `String` | legacyGuidAsIfcGlobalId |  | 
-| `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
-| [`PublicationStatus`](PSD_IFC5#publicationStatus) | status |  | 
-| [`TypeComplexProperty`](PSD_IFC5#typeComplexProperty) | typeComplexProperty |  | 
-| [`TypePropertyBoundedValue`](PSD_IFC5#typePropertyBoundedValue) | typePropertyBoundedValue |  | 
-| [`TypePropertyEnumeratedValue`](PSD_IFC5#typePropertyEnumeratedValue) | typePropertyEnumeratedValue |  | 
-| [`TypePropertyListValue`](PSD_IFC5#typePropertyListValue) | typePropertyListValue |  | 
-| [`TypePropertyReferenceValue`](PSD_IFC5#typePropertyReferenceValue) | typePropertyReferenceValue |  | 
-| [`TypePropertySingleValue`](PSD_IFC5#typePropertySingleValue) | typePropertySingleValue |  | 
-| [`TypePropertyTableValue`](PSD_IFC5#typePropertyTableValue) | typePropertyTableValue |  | 
-
-
-## `PropertySet`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | name |  | 
-| `String` | definition |  | 
-| `String` | ifdGuid |  |
-| `List<`[`ApplicableIfcClass`](PSD_IFC5#applicableIfcClass)`>` | applicableIfcClasses |  | 
-| [`IfcVersion`](PSD_IFC5#ifcVersion) | ifcVersion |  | 
-| `String` | legacyGuid |  | 
-| `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
-| `List<`[`Property`](PSD_IFC5#property)`>` | properties|  | 
-
-
-## `PublicationStatus`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `DateTime` | dateOfActivation |  | 
-| `DateTime` | dateOfCreation |  | 
-| `DateTime` | dateOfDeactivation |  | 
-| `DateTime` | dateOfLastChange |  | 
-| `DateTime` | dateOfRevision |  | 
-| `DateTime` | dateOfVersion |  | 
-| `String` | languageOfCreator |  | 
-| `Int32` | revisionNumber |  | 
-| `String` | status |  | 
-| `Int32` | versionNumber |  | 
-
-
-## `ReferenceClass`
-
-Enum
-
-| Value | Name | Summary | 
-| --- | --- | --- | 
-| `0` | IfcMaterialDefinition |  | 
-| `1` | IfcPerson |  | 
-| `2` | IfcOrganization |  | 
-| `3` | IfcPersonAndOrganization |  | 
-| `4` | IfcExternalReference |  | 
-| `5` | IfcTimeSeries |  | 
-| `6` | IfcAddress |  | 
-| `7` | IfcAppliedValue |  | 
-
-
-## `TableDefValues`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `IfcDataType` | dataType |  | 
-| `String` | measureType |  | 
-| `String` | unitType |  | 
-
-
-## `TypeComplexProperty`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | name |  | 
-| `List<`[`Property`](PSD_IFC5#property)`>` | subProperties |  | 
-
-
-## `TypeOfValue`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | typeName |  | 
-
-
-## `TypePropertyBoundedValue`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `IfcDataType` | dataType |  | 
-| `String` | LowerBoundValue |  | 
-| `String` | measureType |  | 
-| `String` | unitType |  | 
-| `String` | UpperBoundValue |  | 
-
-
-## `TypePropertyEnumeratedValue`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `List<EnumerationValue>` | enumerationValues |  | 
-| `String` | listName |  | 
-
-
-## `TypePropertyListValue`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `IfcDataType` | dataType |  | 
-| `List<String>` | listValues |  | 
-| `String` | measureType |  | 
-| `String` | unitType |  | 
-
-
-## `TypePropertyReferenceValue`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | guid |  | 
-| `String` | libraryName |  | 
-| `ReferenceClass` | refType |  | 
-| `String` | sectionref |  | 
-| `String` | url |  | 
-
-
-## `TypePropertySingleValue`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `IfcDataType` | dataType |  | 
-| `String` | measureType |  | 
-| `String` | unitType |  | 
-
-
-## `TypePropertyTableValue`
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `TableDefValues` | DefinedValue |  | 
-| `TableDefValues` | DefiningValue |  | 
-| `String` | Expression |  | 
