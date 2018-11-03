@@ -197,109 +197,109 @@ Enum
 
 | Value | Name | Summary | 
 | --- | --- | --- | 
-| `0` | IfcAmountOfSubstanceMeasure | [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcamountofsubstancemeasure.htm) | 
-| `1` | IfcContextDependentMeasure |  | 
-| `2` | IfcCountMeasure |  | 
-| `3` | IfcDescriptiveMeasure |  | 
-| `4` | IfcAreaMeasure |  | 
-| `5` | IfcComplexNumber |  | 
-| `6` | IfcElectricCurrentMeasure |  | 
-| `7` | IfcLengthMeasure |  | 
-| `8` | IfcLuminousIntensityMeasure |  | 
-| `9` | IfcMassMeasure |  | 
-| `10` | IfcNonNegativeLengthMeasure |  | 
-| `11` | IfcNormalisedRatioMeasure |  | 
-| `12` | IfcNumericMeasure |  | 
-| `13` | IfcParameterValue |  | 
-| `14` | IfcPlaneAngleMeasure |  | 
-| `15` | IfcPositiveLengthMeasure |  | 
-| `16` | IfcPositivePlaneAngleMeasure |  | 
-| `17` | IfcPositiveRatioMeasure |  | 
-| `18` | IfcRatioMeasure |  | 
-| `19` | IfcSolidAngleMeasure |  | 
-| `20` | IfcThermodynamicTemperatureMeasure |  | 
-| `21` | IfcTimeMeasure |  | 
-| `22` | IfcVolumeMeasure |  | 
-| `23` | IfcBoolean |  | 
-| `24` | IfcDate |  | 
-| `25` | IfcDateTime |  | 
-| `26` | IfcDuration |  | 
-| `27` | IfcIdentifier |  | 
-| `28` | IfcInteger |  | 
-| `29` | IfcLabel |  | 
-| `30` | IfcLogical |  | 
-| `31` | IfcReal |  | 
-| `32` | IfcText |  | 
-| `33` | IfcTime |  | 
-| `34` | IfcTimeStamp |  | 
-| `35` | IfcAbsorbedDoseMeasure |  | 
-| `36` | IfcAccelerationMeasure |  | 
-| `37` | IfcAngularVelocityMeasure |  | 
-| `38` | IfcAreaDensityMeasure |  | 
-| `39` | IfcCompoundPlaneAngleMeasure |  | 
-| `40` | IfcCurvatureMeasure |  | 
-| `41` | IfcDoseEquivalentMeasure |  | 
-| `42` | IfcDynamicViscosityMeasure |  | 
-| `43` | IfcElectricCapacitanceMeasure |  | 
-| `44` | IfcElectricChargeMeasure |  | 
-| `45` | IfcElectricConductanceMeasure |  | 
-| `46` | IfcElectricResistanceMeasure |  | 
-| `47` | IfcElectricVoltageMeasure |  | 
-| `48` | IfcEnergyMeasure |  | 
-| `49` | IfcForceMeasure |  | 
-| `50` | IfcFrequencyMeasure |  | 
-| `51` | IfcHeatFluxDensityMeasure |  | 
-| `52` | IfcHeatingValueMeasure |  | 
-| `53` | IfcIlluminanceMeasure |  | 
-| `54` | IfcInductanceMeasure |  | 
-| `55` | IfcIntegerCountRateMeasure |  | 
-| `56` | IfcIonConcentrationMeasure |  | 
-| `57` | IfcIsothermalMoistureCapacityMeasure |  | 
-| `58` | IfcKinematicViscosityMeasure |  | 
-| `59` | IfcLinearForceMeasure |  | 
-| `60` | IfcLinearMomentMeasure |  | 
-| `61` | IfcLinearStiffnessMeasure |  | 
-| `62` | IfcLinearVelocityMeasure |  | 
-| `63` | IfcLuminousFluxMeasure |  | 
-| `64` | IfcLuminousIntensityDistributionMeasure |  | 
-| `65` | IfcMagneticFluxDensityMeasure |  | 
-| `66` | IfcMagneticFluxMeasure |  | 
-| `67` | IfcMassDensityMeasure |  | 
-| `68` | IfcMassFlowRateMeasure |  | 
-| `69` | IfcMassPerLengthMeasure |  | 
-| `70` | IfcModulusOfElasticityMeasure |  | 
-| `71` | IfcModulusOfLinearSubgradeReactionMeasure |  | 
-| `72` | IfcModulusOfRotationalSubgradeReactionMeasure |  | 
-| `73` | IfcModulusOfSubgradeReactionMeasure |  | 
-| `74` | IfcMoistureDiffusivityMeasure |  | 
-| `75` | IfcMolecularWeightMeasure |  | 
-| `76` | IfcMomentOfInertiaMeasure |  | 
-| `77` | IfcMonetaryMeasure |  | 
-| `78` | IfcPHMeasure |  | 
-| `79` | IfcPlanarForceMeasure |  | 
-| `80` | IfcPowerMeasure |  | 
-| `81` | IfcPressureMeasure |  | 
-| `82` | IfcRadioActivityMeasure |  | 
-| `83` | IfcRotationalFrequencyMeasure |  | 
-| `84` | IfcRotationalMassMeasure |  | 
-| `85` | IfcRotationalStiffnessMeasure |  | 
-| `86` | IfcSectionModulusMeasure |  | 
-| `87` | IfcSectionalAreaIntegralMeasure |  | 
-| `88` | IfcShearModulusMeasure |  | 
-| `89` | IfcSoundPowerLevelMeasure |  | 
-| `90` | IfcSoundPowerMeasure |  | 
-| `91` | IfcSoundPressureLevelMeasure |  | 
-| `92` | IfcSoundPressureMeasure |  | 
-| `93` | IfcSpecificHeatCapacityMeasure |  | 
-| `94` | IfcTemperatureGradientMeasure |  | 
-| `95` | IfcTemperatureRateOfChangeMeasure |  | 
-| `96` | IfcThermalAdmittanceMeasure |  | 
-| `97` | IfcThermalConductivityMeasure |  | 
-| `98` | IfcThermalExpansionCoefficientMeasure |  | 
-| `99` | IfcThermalResistanceMeasure |  | 
-| `100` | IfcThermalTransmittanceMeasure |  | 
-| `101` | IfcTorqueMeasure |  | 
-| `102` | IfcVaporPermeabilityMeasure |  | 
-| `103` | IfcVolumetricFlowRateMeasure |  | 
-| `104` | IfcWarpingConstantMeasure |  | 
-| `105` | IfcWarpingMomentMeasure |  | 
+| `0` | IfcAmountOfSubstanceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcamountofsubstancemeasure.htm) | 
+| `1` | IfcContextDependentMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifccontextdependentmeasure.htm) | 
+| `2` | IfcCountMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifccountmeasure.htm) | 
+| `3` | IfcDescriptiveMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcdescriptivemeasure.htm) | 
+| `4` | IfcAreaMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcareameasure.htm) | 
+| `5` | IfcComplexNumber| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifccomplexnumber.htm) | 
+| `6` | IfcElectricCurrentMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcelectriccurrentmeasure.htm) | 
+| `7` | IfcLengthMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifclengthmeasure.htm) | 
+| `8` | IfcLuminousIntensityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcluminousintensitymeasure.htm) | 
+| `9` | IfcMassMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmassmeasure.htm) | 
+| `10` | IfcNonNegativeLengthMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcnonnegativelengthmeasure.htm) | 
+| `11` | IfcNormalisedRatioMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcnormalisedratiomeasure.htm) | 
+| `12` | IfcNumericMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcnumericmeasure.htm) | 
+| `13` | IfcParameterValue| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcparametervalue.htm) | 
+| `14` | IfcPlaneAngleMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcplaneanglemeasure.htm) | 
+| `15` | IfcPositiveLengthMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcpositivelengthmeasure.htm) | 
+| `16` | IfcPositivePlaneAngleMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcpositiveplaneanglemeasure.htm) | 
+| `17` | IfcPositiveRatioMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcpositiveratiomeasure.htm) | 
+| `18` | IfcRatioMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcratiomeasure.htm) | 
+| `19` | IfcSolidAngleMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcsolidanglemeasure.htm) | 
+| `20` | IfcThermodynamicTemperatureMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcthermodynamictemperaturemeasure.htm) | 
+| `21` | IfcTimeMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifctimemeasure.htm) | 
+| `22` | IfcVolumeMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcvolumemeasure.htm) | 
+| `23` | IfcBoolean| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcboolean.htm) | 
+| `24` | IfcDate| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcdate.htm) | 
+| `25` | IfcDateTime| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcdatetime.htm) | 
+| `26` | IfcDuration| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcduration.htm) | 
+| `27` | IfcIdentifier| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcidentifier.htm) | 
+| `28` | IfcInteger| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcinteger.htm) | 
+| `29` | IfcLabel| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifclabel.htm) | 
+| `30` | IfcLogical| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifclogical.htm) | 
+| `31` | IfcReal| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcreal.htm) | 
+| `32` | IfcText| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifctext.htm) | 
+| `33` | IfcTime| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifctime.htm) | 
+| `34` | IfcTimeStamp| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifctimestamp.htm) | 
+| `35` | IfcAbsorbedDoseMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcabsorbeddosemeasure.htm) | 
+| `36` | IfcAccelerationMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcaccelerationmeasure.htm) | 
+| `37` | IfcAngularVelocityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcangularvelocitymeasure.htm) | 
+| `38` | IfcAreaDensityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcareadensitymeasure.htm) | 
+| `39` | IfcCompoundPlaneAngleMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifccompoundplaneanglemeasure.htm) | 
+| `40` | IfcCurvatureMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifccurvaturemeasure.htm) | 
+| `41` | IfcDoseEquivalentMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcdoseequivalentmeasure.htm) | 
+| `42` | IfcDynamicViscosityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcdynamicviscositymeasure.htm) | 
+| `43` | IfcElectricCapacitanceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcelectriccapacitancemeasure.htm) | 
+| `44` | IfcElectricChargeMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcelectricchargemeasure.htm) | 
+| `45` | IfcElectricConductanceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcelectricconductancemeasure.htm) | 
+| `46` | IfcElectricResistanceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcelectricresistancemeasure.htm) | 
+| `47` | IfcElectricVoltageMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcelectricvoltagemeasure.htm) | 
+| `48` | IfcEnergyMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcenergymeasure.htm) | 
+| `49` | IfcForceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcforcemeasure.htm) | 
+| `50` | IfcFrequencyMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcfrequencymeasure.htm) | 
+| `51` | IfcHeatFluxDensityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcheatfluxdensitymeasure.htm) | 
+| `52` | IfcHeatingValueMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcheatingvaluemeasure.htm) | 
+| `53` | IfcIlluminanceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcilluminancemeasure.htm) | 
+| `54` | IfcInductanceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcinductancemeasure.htm) | 
+| `55` | IfcIntegerCountRateMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcintegercountratemeasure.htm) | 
+| `56` | IfcIonConcentrationMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcionconcentrationmeasure.htm) | 
+| `57` | IfcIsothermalMoistureCapacityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcisothermalmoisturecapacitymeasure.htm) | 
+| `58` | IfcKinematicViscosityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifckinematicviscositymeasure.htm) | 
+| `59` | IfcLinearForceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifclinearforcemeasure.htm) | 
+| `60` | IfcLinearMomentMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifclinearmomentmeasure.htm) | 
+| `61` | IfcLinearStiffnessMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifclinearstiffnessmeasure.htm) | 
+| `62` | IfcLinearVelocityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifclinearvelocitymeasure.htm) | 
+| `63` | IfcLuminousFluxMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcluminousfluxmeasure.htm) | 
+| `64` | IfcLuminousIntensityDistributionMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcluminousintensitydistributionmeasure.htm) | 
+| `65` | IfcMagneticFluxDensityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmagneticfluxdensitymeasure.htm) | 
+| `66` | IfcMagneticFluxMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmagneticfluxmeasure.htm) | 
+| `67` | IfcMassDensityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmassdensitymeasure.htm) | 
+| `68` | IfcMassFlowRateMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmassflowratemeasure.htm) | 
+| `69` | IfcMassPerLengthMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmassperlengthmeasure.htm) | 
+| `70` | IfcModulusOfElasticityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmodulusofelasticitymeasure.htm) | 
+| `71` | IfcModulusOfLinearSubgradeReactionMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmodulusoflinearsubgradereactionmeasure.htm) | 
+| `72` | IfcModulusOfRotationalSubgradeReactionMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmodulusofrotationalsubgradereactionmeasure.htm) | 
+| `73` | IfcModulusOfSubgradeReactionMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmodulusofsubgradereactionmeasure.htm) | 
+| `74` | IfcMoistureDiffusivityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmoisturediffusivitymeasure.htm) | 
+| `75` | IfcMolecularWeightMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmolecularweightmeasure.htm) | 
+| `76` | IfcMomentOfInertiaMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmomentofinertiameasure.htm) | 
+| `77` | IfcMonetaryMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcmonetarymeasure.htm) | 
+| `78` | IfcPHMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcphmeasure.htm) | 
+| `79` | IfcPlanarForceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcplanarforcemeasure.htm) | 
+| `80` | IfcPowerMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcpowermeasure.htm) | 
+| `81` | IfcPressureMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcpressuremeasure.htm) | 
+| `82` | IfcRadioActivityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcradioactivitymeasure.htm) | 
+| `83` | IfcRotationalFrequencyMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcrotationalfrequencymeasure.htm) | 
+| `84` | IfcRotationalMassMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcrotationalmassmeasure.htm) | 
+| `85` | IfcRotationalStiffnessMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcrotationalstiffnessmeasure.htm) | 
+| `86` | IfcSectionModulusMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcsectionmodulusmeasure.htm) | 
+| `87` | IfcSectionalAreaIntegralMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcsectionalareaintegralmeasure.htm) | 
+| `88` | IfcShearModulusMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcshearmodulusmeasure.htm) | 
+| `89` | IfcSoundPowerLevelMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcsoundpowerlevelmeasure.htm) | 
+| `90` | IfcSoundPowerMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcsoundpowermeasure.htm) | 
+| `91` | IfcSoundPressureLevelMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcsoundpressurelevelmeasure.htm) | 
+| `92` | IfcSoundPressureMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcsoundpressuremeasure.htm) | 
+| `93` | IfcSpecificHeatCapacityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcspecificheatcapacitymeasure.htm) | 
+| `94` | IfcTemperatureGradientMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifctemperaturegradientmeasure.htm) | 
+| `95` | IfcTemperatureRateOfChangeMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifctemperaturerateofchangemeasure.htm) | 
+| `96` | IfcThermalAdmittanceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcthermaladmittancemeasure.htm) | 
+| `97` | IfcThermalConductivityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcthermalconductivitymeasure.htm) | 
+| `98` | IfcThermalExpansionCoefficientMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcthermalexpansioncoefficientmeasure.htm) | 
+| `99` | IfcThermalResistanceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcthermalresistancemeasure.htm) | 
+| `100` | IfcThermalTransmittanceMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcthermaltransmittancemeasure.htm) | 
+| `101` | IfcTorqueMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifctorquemeasure.htm) | 
+| `102` | IfcVaporPermeabilityMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcvaporpermeabilitymeasure.htm) | 
+| `103` | IfcVolumetricFlowRateMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcvolumetricflowratemeasure.htm) | 
+| `104` | IfcWarpingConstantMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcwarpingconstantmeasure.htm) | 
+| `105` | IfcWarpingMomentMeasure| [see here](http://www.buildingsmart-tech.org/ifc/IFC4/Add2TC1/html/link/ifcwarpingmomentmeasure.htm) | 
