@@ -172,9 +172,9 @@
 |`string` |dictionaryNamespace |  | 
 |`string` |dictionaryWebUri |  | 
 |`string` |dictionaryApiUri |  | 
-|`string` |ifdGuid |  | 
-|`string` |legacyGuid |  | 
-|`string` |legacyGuidAsIfcGlobalId |  | 
+|`string` |ifdGuid |The Globally Unique Identifier (GUID). The ifdGuid is referencing the IFD GUID in bSDD. The GUID has be be in the short IFC format (e.g. "3gkkW0qRmHuO00025QrE$V"). | 
+|`string` |legacyGuid | The Globally Unique Identifier (GUID) of the PSets files in the UUID-notation without dashes (e.g. "57735433d37a4372b84c44a53ac146fa"). The legacyGuid is not referencing the IFD GUID in bSDD in all cases. | 
+|`string` |legacyGuidAsIfcGlobalId |The Globally Unique Identifier (GUID) of the PSets files in the short IFC notation  (e.g. "1NSrGpqtf3ShXCHAKwmKRw") . The legacyGuidAsIfcGlobalId is not referencing the IFD GUID in bSDD in all cases.   | 
 
 ## `ReferenceClass`
 
