@@ -153,35 +153,35 @@ Enum
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
+| `String` | name |  | 
 | `String` | definition |  | 
 | `String` | dictionaryIdentifier |  | 
 | `String` | ifdGuid |  | 
 | `String` | legacyGuid |  | 
 | `String` | legacyGuidAsIfcGlobalId |  | 
 | `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
-| `String` | name |  | 
-| `PublicationStatus` | status |  | 
-| `TypeComplexProperty` | typeComplexProperty |  | 
-| `TypePropertyBoundedValue` | typePropertyBoundedValue |  | 
-| `TypePropertyEnumeratedValue` | typePropertyEnumeratedValue |  | 
-| `TypePropertyListValue` | typePropertyListValue |  | 
-| `TypePropertyReferenceValue` | typePropertyReferenceValue |  | 
-| `TypePropertySingleValue` | typePropertySingleValue |  | 
-| `TypePropertyTableValue` | typePropertyTableValue |  | 
+| [`PublicationStatus`](PSD_IFC5#publicationStatus) | status |  | 
+| [`TypeComplexProperty`](PSD_IFC5#typeComplexProperty) | typeComplexProperty |  | 
+| [`TypePropertyBoundedValue`](PSD_IFC5#typePropertyBoundedValue) | typePropertyBoundedValue |  | 
+| [`TypePropertyEnumeratedValue`](PSD_IFC5#typePropertyEnumeratedValue) | typePropertyEnumeratedValue |  | 
+| [`TypePropertyListValue`](PSD_IFC5#typePropertyListValue) | typePropertyListValue |  | 
+| [`TypePropertyReferenceValue`](PSD_IFC5#typePropertyReferenceValue) | typePropertyReferenceValue |  | 
+| [`TypePropertySingleValue`](PSD_IFC5#typePropertySingleValue) | typePropertySingleValue |  | 
+| [`TypePropertyTableValue`](PSD_IFC5#typePropertyTableValue) | typePropertyTableValue |  | 
 
 
 ## `PropertySet`
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `List<ApplicableIfcClass>` | applicableIfcClasses |  | 
+| `String` | name |  | 
 | `String` | definition |  | 
-| `IfcVersion` | ifcVersion |  | 
-| `String` | ifdGuid |  | 
+| `String` | ifdGuid |  |
+| `List<`[`ApplicableIfcClass`](PSD_IFC5#applicableIfcClass)`>` | applicableIfcClasses |  | 
+| [`IfcVersion`](PSD_IFC5#ifcVersion) | ifcVersion |  | 
 | `String` | legacyGuid |  | 
 | `List<`[`Localization`](PSD_IFC5#localization)`>` | localizations |  | 
-| `String` | name |  | 
-| `List<`[`Property`](PSD_IFC5#property)`>` | Properties|  | 
+| `List<`[`Property`](PSD_IFC5#property)`>` | properties|  | 
 
 
 ## `PublicationStatus`
@@ -230,7 +230,7 @@ Enum
 | Type | Name | Summary | 
 | --- | --- | --- | 
 | `String` | name |  | 
-| `List<Property>` | subProperties |  | 
+| `List<`[`Property`](PSD_IFC5#property)`>` | subProperties |  | 
 
 
 ## `TypeOfValue`
