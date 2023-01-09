@@ -1,0 +1,1 @@
+Soon there will be a Wiki page for the buildingSMART Data Dictionary. Stay tuned!
