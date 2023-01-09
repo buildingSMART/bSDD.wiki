@@ -1,4 +1,5 @@
 ## Table of contents
+* [[Home]]
 * [[Introduction to bSDD]] 🚧
   * ~~[[What is bSDD for?]]~~ 🚧
   * ~~[[Who manages bSDD?]]~~ 🚧
