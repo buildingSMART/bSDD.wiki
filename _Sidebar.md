@@ -1,5 +1,5 @@
 ## Table of contents
-* ~~[[Introduction to bSDD]]~~ 🚧
+* [[Introduction to bSDD]] 🚧
   * ~~[[What is bSDD for?]]~~ 🚧
   * ~~[[Who manages bSDD?]]~~ 🚧
   * ~~[[Related standards]]~~ 🚧
@@ -31,6 +31,10 @@
   * ~~[[bSDD classifications ↔️ IfcClassificationReference]]~~ 🚧 
   * ~~[[bSDD properties ↔️ IfcProperty]]~~ 🚧 
   * ~~[[bSDD material ↔️ IfcMaterial]]~~ 🚧 
+
+* ~~[[Validating IFC with bSDD]]~~ 🚧
+
+* ~~[[Linking bSDD in IDS]]~~ 🚧
 
 * Further Reading
   * ~~[[FAQ]]~~ 🚧
