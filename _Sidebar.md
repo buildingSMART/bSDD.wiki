@@ -21,6 +21,7 @@
   * ~~[[Logging in]]~~ 🚧
   * ~~[[Publishing own domain]]~~ 🚧
   * ~~[[JSON import]]~~ 🚧
+  * ~~[[Uploading RDF/TTL to bSDD]]~~ 🚧
   * ~~[[Managing your data]]~~ 🚧
 
 * Contributing to bSDD
@@ -35,6 +36,11 @@
   * ~~[[Validating IFC with bSDD]]~~ 🚧
 
 * ~~[[Linking bSDD in IDS]]~~ 🚧
+
+* ~~[[bSDD and Linked data]]~~ 🚧
+  * ~~[[Uploading RDF/TTL to bSDD]]~~ 🚧
+  * ~~[[Exporting bSDD to RDF/TTL]]~~ 🚧
+  * ~~[[Using bSDD as a knowledge graph]]~~ 🚧
 
 * Further Reading
   * ~~[[FAQ]]~~ 🚧
