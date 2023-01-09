@@ -1,6 +1,6 @@
 ## Table of contents
 * [[Home]]
-* [[Introduction to bSDD]] 🚧
+  * [[Introduction to bSDD]] 🚧
   * ~~[[What is bSDD for?]]~~ 🚧
   * ~~[[Who manages bSDD?]]~~ 🚧
   * ~~[[Related standards]]~~ 🚧
