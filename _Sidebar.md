@@ -32,8 +32,7 @@
   * ~~[[bSDD classifications ↔️ IfcClassificationReference]]~~ 🚧 
   * ~~[[bSDD properties ↔️ IfcProperty]]~~ 🚧 
   * ~~[[bSDD material ↔️ IfcMaterial]]~~ 🚧 
-
-* ~~[[Validating IFC with bSDD]]~~ 🚧
+  * ~~[[Validating IFC with bSDD]]~~ 🚧
 
 * ~~[[Linking bSDD in IDS]]~~ 🚧
 
