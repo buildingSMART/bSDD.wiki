@@ -1,12 +1,3 @@
-© buildingSMART International
+<a href="https://github.com/buildingSMART/bSDD/wiki"><img width="30" height="30" alt="HOME" src="https://github.com/user-attachments/assets/af498172-3e8e-443f-bb06-d130e8ab0220" alt="Description of the image"></a> 
 
-[**buildingsmart.org**](https://www.buildingsmart.org/) |
-[bSDD Page](https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/) |
-[**bSDD Search**](https://search.bsdd.buildingsmart.org/) |
-[bSDD Manage](https://manage.bsdd.buildingsmart.org/) |
-[**bSDD API**](https://app.swaggerhub.com/apis-docs/buildingSMART/Dictionaries/v1) |
-[FAQ](https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/#faq) |
-[**Learn**](https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/#get-familiar) |
-[Software](https://technical.buildingsmart.org/bsdd-software-implementations/) |
-[**Technical updates**](https://forums.buildingsmart.org/t/bsdd-tech-updates/4889/999) |
-[Content updates](https://forums.buildingsmart.org/t/bsdd-content-updates/6067/9999)
+© buildingSMART International
