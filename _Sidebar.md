@@ -1,50 +1,24 @@
-## Table of contents
-* [[Home]]
-  * [[Introduction to bSDD]] 🚧
-  * ~~[[What is bSDD for?]]~~ 🚧
-  * ~~[[Who manages bSDD?]]~~ 🚧
-  * ~~[[Related standards]]~~ 🚧
+## Relevant resources
 
-* ~~[[bSDD model]]~~ 🚧
-  * ~~[[Domain]]~~ 🚧
-  * ~~[[Classification]]~~ 🚧
-  * ~~[[Property]]~~ 🚧
-  * ~~[[Material]]~~ 🚧
-  * ~~[[Versioning]]~~ 🚧
+**bSDD:**
+* [bSDD Page](https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/)
+* [bSDD Search](https://search.bsdd.buildingsmart.org/)
+* [bSDD Manage](https://manage.bsdd.buildingsmart.org/)
+* [bSDD API](https://app.swaggerhub.com/apis-docs/buildingSMART/Dictionaries/v1)
+* [bSDD FAQ](https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/#faq)
+* [Get familiar with bSDD](https://www.buildingsmart.org/users/services/buildingsmart-data-dictionary/#get-familiar)
+* [Software implementations](https://technical.buildingsmart.org/bsdd-software-implementations/)
+* [Technical updates to bSDD](https://forums.buildingsmart.org/t/bsdd-tech-updates/4889/999)
+* [Content updates in bSDD](https://forums.buildingsmart.org/t/bsdd-content-updates/6067/9999)
 
-* ~~[[Using bSDD]]~~ 🚧
-  * ~~[[Search page]]~~ 🚧
-  * ~~[[REST API]]~~ 🚧
-  * ~~[[GraphQL API]]~~ 🚧
+**General buildingSMART & openBIM:**
+* [buildingsmart.org](https://www.buildingsmart.org/)
+* [IFC](https://www.buildingsmart.org/standards/bsi-standards/industry-foundation-classes/)
+* [IDS](https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/)
+* [BCF](https://www.buildingsmart.org/standards/bsi-standards/bim-collaboration-format/)
+* [Validation Service](https://www.buildingsmart.org/users/services/validation-service/)
+* [Software certification](https://www.buildingsmart.org/compliance/software-certification/)
 
-* Uploading data to bSDD
-  * ~~[[Logging in]]~~ 🚧
-  * ~~[[Publishing own domain]]~~ 🚧
-  * ~~[[JSON import]]~~ 🚧
-  * ~~[[Uploading RDF/TTL to bSDD]]~~ 🚧
-  * ~~[[Managing your data]]~~ 🚧
+**Contact us**
 
-* Contributing to bSDD
-  * ~~[[Submitting an Issue]]~~ 🚧
-  * ~~[[Developing bSDD]]~~ 🚧
-
-* ~~[[Linking IFC with bSDD]]~~ 🚧
-  * ~~[[bSDD domain ↔️ IfcClassification]]~~ 🚧 
-  * ~~[[bSDD classifications ↔️ IfcClassificationReference]]~~ 🚧 
-  * ~~[[bSDD properties ↔️ IfcProperty]]~~ 🚧 
-  * ~~[[bSDD material ↔️ IfcMaterial]]~~ 🚧 
-  * ~~[[Validating IFC with bSDD]]~~ 🚧
-
-* ~~[[Linking bSDD in IDS]]~~ 🚧
-
-* ~~[[bSDD and Linked data]]~~ 🚧
-  * ~~[[Uploading RDF/TTL to bSDD]]~~ 🚧
-  * ~~[[Exporting bSDD to RDF/TTL]]~~ 🚧
-  * ~~[[Using bSDD as a knowledge graph]]~~ 🚧
-
-* Further Reading
-  * ~~[[FAQ]]~~ 🚧
-  * ~~[[Tools using bSDD]]~~ 🚧
-
-## Contact us
-Send an email to [bsdd_support@buildingsmart.org](mailto:bsdd_support@buildingsmart.org)
+[bsdd_support@buildingsmart.org](mailto:bsdd_support@buildingsmart.org)
